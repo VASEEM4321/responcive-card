@@ -1,2 +1,2 @@
-# responcive-card
+# responsive-card
 responsive card
